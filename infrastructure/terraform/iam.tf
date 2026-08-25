@@ -1,3 +1,4 @@
+data "aws_caller_identity" "current" {}
 resource "aws_iam_role" "data_engineer" {
   name = "DataEngineerRole"
 
